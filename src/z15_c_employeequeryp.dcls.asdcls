@@ -1,0 +1,8 @@
+@EndUserText.label: 'Employee Query Access Control'
+@MappingRole: true
+define role Z15_C_EMPLOYEEQUERYP {
+    grant select on Z15_C_EMPLOYEEQUERYP
+    where inheriting conditions 
+      from entity Z15_R_EMPLOYEE;
+                        
+}
